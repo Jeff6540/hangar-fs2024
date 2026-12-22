@@ -1,3 +1,13 @@
+## Hangar FS 2024 — Addon Manager 12.9.4
+
+🇫🇷 **Nouvel avion**
+- ✈️ Plan de vol : le **Bombardier Global 6000** (iniBuilds Global Jet pour MSFS 2024) est ajouté à la liste des avions, avec ses performances (Mach 0,85, FL410, 6 000 NM).
+
+🇬🇧 **New aircraft**
+- ✈️ Flight plan: the **Bombardier Global 6000** (iniBuilds Global Jet for MSFS 2024) is added to the aircraft list, with its performance (Mach 0.85, FL410, 6,000 NM).
+
+---
+
 ## Hangar FS 2024 — Addon Manager 12.9.3
 
 🇫🇷 **Plusieurs disques et stabilité**

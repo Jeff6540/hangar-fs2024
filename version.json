@@ -1,6 +1,6 @@
 {
-  "version": "12.9.3",
+  "version": "12.9.4",
   "url": "https://github.com/jeff6540/hangar-fs2024/releases/latest",
-  "notes_fr": "Bibliothèque sur plusieurs disques (Réglages > Autres dossiers), bandeau quand un service extérieur ne répond pas, propositions d'aéroports sans terrains non commerciaux pour les avions de ligne",
-  "notes_en": "Library on several drives (Settings > Other folders), banner when an external service does not answer, airport suggestions without non-commercial fields for airliners"
+  "notes_fr": "Nouvel avion dans la liste du plan de vol : Bombardier Global 6000 (iniBuilds Global Jet)",
+  "notes_en": "New aircraft in the flight plan list: Bombardier Global 6000 (iniBuilds Global Jet)"
 }
